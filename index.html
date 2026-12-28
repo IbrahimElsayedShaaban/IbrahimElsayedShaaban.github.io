@@ -229,6 +229,22 @@
 
   .two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px)}
 
+  /* certifications */
+  .certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .cert{
+    border:1px solid var(--line-soft);border-radius:16px;padding:18px 20px;
+    background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,0));
+    display:grid;gap:5px;transition:border-color .25s ease, transform .25s ease;
+  }
+  .cert:hover{border-color:rgba(200,245,96,.3);transform:translateY(-2px)}
+  .cert .name{
+    display:flex;gap:10px;align-items:flex-start;
+    font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:1rem;
+    letter-spacing:-.01em;line-height:1.35;color:var(--ink);
+  }
+  .cert .name::before{content:"\2713";color:var(--accent);font-size:13px;line-height:1.5;flex:none}
+  .cert .iss{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-left:21px}
+
   /* contact */
   .contact{border-top:1px solid var(--line-soft)}
   .contact-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(26px,5vw,60px);align-items:center}
@@ -278,6 +294,7 @@
     .portrait .ring{width:min(250px,80%)}
     .portrait .halo{width:min(214px,66%)}
     .skills{grid-template-columns:1fr}
+    .certs{grid-template-columns:1fr}
     h1{letter-spacing:-.03em}
     .chip.c4,.chip.c2{display:none}
     section{padding:52px 0}
@@ -514,15 +531,16 @@
               <p>Ministry of Communications scholarship track covering the data and AI stack end to end.</p>
             </div>
             <div class="titem">
-              <div class="when">2025 — 2026</div>
-              <h3>AI for Business</h3>
-              <div class="where">NTI, Mansoura</div>
-              <p>Applied AI course alongside my graduation year; exam break until late January.</p>
+              <div class="when">Summer 2025</div>
+              <h3>Computer Networks Summer Training</h3>
+              <div class="where">Damietta University</div>
+              <p>Practical training in networking: TCP/IP, subnetting, routing and switching fundamentals.</p>
             </div>
             <div class="titem">
-              <div class="when">Certification</div>
-              <h3>Red Hat System Administration I</h3>
-              <div class="where">Linux administration fundamentals</div>
+              <div class="when">2026 — 2027</div>
+              <h3>AI for Business</h3>
+              <div class="where">NTI, Mansoura</div>
+              <p>Applied AI course at NTI's Mansoura centre, running into February 2027; exam break until late January.</p>
             </div>
           </div>
         </div>
@@ -547,6 +565,25 @@
               <div class="where">Networking · Windows Server · Linux</div>
               <p>Working through CCNA-track networking material, Windows Server administration and Linux fundamentals, with the projects above as the practice ground.</p>
             </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal" style="margin-top:clamp(34px,5vw,54px)">
+        <div class="mono" style="margin-bottom:16px">Certifications</div>
+        <div class="certs">
+          <div class="cert">
+            <div class="name">Red Hat System Administration I</div>
+            <div class="iss">ITI · 2025</div>
+          </div>
+          <div class="cert">
+            <div class="name">Data Analysis Using Excel</div>
+          </div>
+          <div class="cert">
+            <div class="name">Analyzing and Visualizing Data with Microsoft Excel</div>
+          </div>
+          <div class="cert">
+            <div class="name">Generative AI</div>
           </div>
         </div>
       </div>
